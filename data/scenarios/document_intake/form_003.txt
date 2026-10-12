@@ -1,0 +1,7 @@
+EQUIPMENT RETURN FORM (fictional)
+Employee: R. Patel
+Last day: 2026-10-10
+Items being returned: Laptop (asset tag BL-39017), charger, headset
+Condition notes: Laptop screen has a small crack in the lower left corner.
+Shipping: Prepaid label requested
+Manager signature: [missing]

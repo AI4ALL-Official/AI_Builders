@@ -1,0 +1,50 @@
+{
+  "_instructions": "Score each criterion 1 (poor fit) to 5 (strong fit). Add your own capstone idea as a new entry. Notes are for your reasoning.",
+  "candidates": [
+    {
+      "name": "IT ticket triage and routing",
+      "description": "Read incoming help desk tickets, suggest category and priority, link duplicates, and draft a first reply for a technician to send.",
+      "scores": {
+        "frequency": 5,
+        "clear_success_criteria": 4,
+        "error_tolerance": 4,
+        "reversibility": 5,
+        "data_access": 4,
+        "verifiability": 4,
+        "low_judgment_needed": 3,
+        "value_if_solved": 4
+      },
+      "notes": "High volume, mistakes are caught by the technician, nothing irreversible if a human sends the reply."
+    },
+    {
+      "name": "Automatically approve or deny expense reports",
+      "description": "Agent reads receipts and policy, then approves or rejects reimbursements with no human review.",
+      "scores": {
+        "frequency": 4,
+        "clear_success_criteria": 3,
+        "error_tolerance": 2,
+        "reversibility": 2,
+        "data_access": 3,
+        "verifiability": 3,
+        "low_judgment_needed": 2,
+        "value_if_solved": 4
+      },
+      "notes": "Money moves and employees are affected. Could be a fit as a pre-check that flags issues for a human."
+    },
+    {
+      "name": "Meeting follow-up automation",
+      "description": "From a meeting transcript, draft the summary, list action items with owners, and create calendar holds after the organizer confirms.",
+      "scores": {
+        "frequency": 5,
+        "clear_success_criteria": 3,
+        "error_tolerance": 4,
+        "reversibility": 4,
+        "data_access": 3,
+        "verifiability": 4,
+        "low_judgment_needed": 3,
+        "value_if_solved": 3
+      },
+      "notes": "Transcripts may contain confidential content. Check what may be sent to which model."
+    }
+  ]
+}

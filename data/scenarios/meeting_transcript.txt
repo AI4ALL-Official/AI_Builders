@@ -1,0 +1,16 @@
+Meeting: Q4 Onboarding Process Review (fictional)
+Date: 2026-10-06
+Attendees: Priya (People Ops lead), Marcus (IT), Dana (Finance), Leo (Engineering manager)
+
+Priya: Thanks everyone. Main goal today is to cut new-hire setup time. Right now laptops arrive on day two or three for remote hires.
+Marcus: The bottleneck is the onboarding ticket. HR opens it five business days out, but we often get missing info like the team or the laptop model.
+Leo: For engineering we always need the high-memory model, and that is backordered half the time.
+Dana: Finance needs the cost center on the ticket too. Without it we cannot approve the purchase.
+Priya: So the ticket template needs team, laptop model, and cost center as required fields. Marcus, can you update the template by next Friday?
+Marcus: Yes, I can have it done by October 17.
+Priya: Leo, can you send Marcus a forecast of engineering hires for Q4 so he can pre-order laptops?
+Leo: I will send that this week.
+Dana: I will check whether we can pre-approve a budget for a laptop buffer. I need to talk to my director first, so maybe two weeks.
+Priya: Great. I will write up the new process doc once the template changes are in. Let's meet again on the 27th.
+Marcus: One more thing, someone should tell the recruiting team about the new required fields.
+Priya: Good point. I will mention it at their standup.

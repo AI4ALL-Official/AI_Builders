@@ -1,0 +1,8 @@
+SOFTWARE ACCESS REQUEST (fictional)
+Requester: Jordan Lee, Marketing Analyst
+Manager: Sam Ortiz
+Software: Tableau Creator license
+Business reason: Building the monthly campaign performance dashboard.
+Data accessed: Campaign metrics (Internal)
+Start date: 2026-10-20
+Cost center: MKT-204

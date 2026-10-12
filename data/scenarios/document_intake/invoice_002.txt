@@ -1,0 +1,13 @@
+INVOICE (fictional)
+Vendor: Northfield Office Supply
+Invoice #: NFS-88213
+Bill to: Brightline Co., Facilities
+Date: 2026-09-30
+Items:
+  12 x Ergonomic keyboard @ $64.00 = $768.00
+  12 x Monitor arm @ $89.00 = $1,068.00
+Subtotal: $1,836.00
+Tax: $146.88
+Total due: $1,982.88
+Payment terms: Net 30
+PO number: (none provided)

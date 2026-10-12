@@ -1,0 +1,12 @@
+# Core (all labs)
+anthropic>=0.40
+pydantic>=2
+scikit-learn>=1.3
+pytest>=8
+requests>=2.31
+
+# Session 7 web app
+streamlit>=1.35
+
+# Optional: semantic search in session 4 (downloads a ~90 MB model on first use)
+# sentence-transformers>=3
