@@ -11,7 +11,7 @@ Run:
 
 Things to try (real model or mock):
   * Remove the examples from STRONG_PROMPT. What changes?
-  * Add a new rule to apply_rules(). Why is a rule better than asking nicely?
+  * Add a new rule to apply_rules(). Why is a code rule more reliable than an instruction in the prompt?
 """
 import json
 import re

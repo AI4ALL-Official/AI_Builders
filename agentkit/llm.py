@@ -5,7 +5,7 @@ Two modes:
   * Mock mode: a small rule-based stand-in (agentkit/mock_llm.py) that returns
     responses in the same shape as the real API. It lets every lab run on a
     locked-down laptop with no key and no network, and it makes class demos
-    repeatable. It is NOT a language model; it is a teaching prop.
+    repeatable. It follows fixed rules and is meant for teaching only.
 
 Mock mode turns on when AGENT_MOCK=1, or automatically when no API key is set.
 

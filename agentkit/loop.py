@@ -169,7 +169,7 @@ def run_agent(client, system: str, user_message: str, tools: list[Tool], *,
             if blocked:
                 say(f"     [blocked] {blocked}")
                 log("tool_blocked", tool=name, reason=blocked)
-                # A human "no" is an answer, not an error; limits and loops are errors.
+                # Treat a human denial as a normal result. Treat limits and loops as errors.
                 out = f"Not executed: {blocked}."
                 is_err = not ("human" in blocked or "queued" in blocked)
                 if "loop" in blocked or "limit" in blocked:

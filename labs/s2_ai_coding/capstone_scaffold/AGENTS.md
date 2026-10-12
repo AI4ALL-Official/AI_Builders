@@ -18,7 +18,7 @@ time the assistant makes the same mistake twice.
 - Never put API keys, tokens, or real customer data in code, tests, or fixtures. Use `.env` (it is git-ignored).
 - Every tool function needs a docstring, type hints, and a test.
 - Tools that change data must be listed in `CONSEQUENTIAL_TOOLS` in `src/tools.py`.
-- Keep functions under about 40 lines. Prefer clear code over clever code.
+- Keep functions under about 40 lines. Prefer simple, readable code.
 - When unsure about a requirement, stop and ask instead of guessing.
 
 ## Done means

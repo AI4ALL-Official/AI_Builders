@@ -23,8 +23,8 @@ approval step) plus a manual checklist to answer out loud to a partner.
 > dimension give a score, the evidence, and the single most valuable fix. Then
 > list anything in the repo that would embarrass me in a live demo. Do not edit files.
 
-Fix what matters. Then ask it to draft (not finish) your write-up from the
-README and code, and rewrite it in your own words: you are the one presenting it.
+Fix the highest-value items first. Then ask it for a first draft of your write-up
+from the README and code, and rewrite it in your own words, since you will present it.
 
 ## Templates
 - `writeup_template.md`: the one-page write-up

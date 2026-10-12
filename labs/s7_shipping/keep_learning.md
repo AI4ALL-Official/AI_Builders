@@ -2,7 +2,7 @@
 
 ## A routine that fits in an hour a week
 - Read release notes for the two or three tools you actually use, not everything.
-- Rerun your own test cases when a model or tool updates. Your eval set is your early warning system.
+- Rerun your own test cases when a model or tool updates. Your own test cases are the first place a change will show up.
 - Keep a short "what I tried" log, like the prompt log from session 2.
 
 ## How to evaluate a new tool in 30 minutes

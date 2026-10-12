@@ -13,9 +13,9 @@ File: `labs/s2_ai_coding/code_review/ai_generated_triage.py`
 | 7 | `add_note(..., notes=[])` mutable default: notes leak across calls and tickets | No | `notes=None` then `notes = notes or []` |
 | 8 | `escalate` swallows every exception and returns False: a failed page for a P1 is silent | No | Catch specific exceptions, log, and alert; never fail silently on P1 |
 | 9 | `escalate` ignores the HTTP response status | No | `resp.raise_for_status()` and handle failures |
-| 10 | Docstring claims SLA comes from policy, but P3 and P4 are business-hour targets in the policy | No | Discuss: the code matches the prompt, not the policy. Specs matter |
+| 10 | Docstring claims SLA comes from policy, but P3 and P4 are business-hour targets in the policy | No | Discuss: the code follows the prompt but misses the policy, so the prompt needed more detail |
 
 Discussion prompts:
 - The five tests catch problems 1 to 5. No test here would ever find 6 to 10.
 - Which of these would an AI reviewer catch? Try it: ask your coding tool to review the file.
-- Problem 10 is a prompt problem, not a code problem. The assistant did what it was asked.
+- Problem 10 comes from the prompt: the assistant did what it was asked.

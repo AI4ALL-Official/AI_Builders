@@ -45,7 +45,7 @@ In your capstone repo, prompt your AI coding tool:
 
 **Constraints discussion:** if your laptop blocks installs or your company
 blocks the API, run in mock mode, use a personal machine with fake data, or
-pair with someone who has access. Write down the constraint; it belongs in your
+pair with someone who has access. Write down the constraint and include it in your
 write-up.
 
 ## Between sessions (about 2 hours)

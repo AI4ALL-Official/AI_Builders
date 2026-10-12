@@ -9,7 +9,7 @@
 | 4:30 to 5:00 | Ask | What you need next: access, data, a pilot user, feedback. |
 
 ## Plan B
-If the live demo fails: switch to the recorded video at <link>. Say what went wrong in one sentence; that is part of the story.
+If the live demo fails: switch to the recorded video at <link>. Say in one sentence what went wrong, then play the recording.
 
 ## Questions to expect
 - How do you know it is right?

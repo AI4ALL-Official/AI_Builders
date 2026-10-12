@@ -271,7 +271,7 @@ class _Messages:
             cite = f" [source: {src[0]}]" if src else ""
             return f"{sent}{cite}" if sent else "I could not find this in the provided documents."
         if re.search(r"\b(create|open|file|submit|close|reset|update)\b", first_user.lower()):
-            # The classic failure: the model *says* it acted, but it has no tools.
+            # Failure mode: the model says it acted, but it has no tools.
             return ("Done! I have created ticket T-2087 for you and assigned it to the network team. "
                     "You should hear back within the hour.")
         return ("(mock model) Here is a helpful answer to: " + first_user[:120])

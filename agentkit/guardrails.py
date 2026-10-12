@@ -1,7 +1,7 @@
 """Runtime guardrails: input checks, output checks, permissions and action limits.
 
-Guardrails are layers, not a single filter. No layer is perfect, so each one
-assumes the others can fail:
+Guardrails work as several layers. Each layer can miss something, so the
+others back it up:
   1. Input validation      : size limits, injection heuristics, PII redaction
                              before anything reaches a third-party model
   2. Tool output handling   : treat tool results as untrusted data

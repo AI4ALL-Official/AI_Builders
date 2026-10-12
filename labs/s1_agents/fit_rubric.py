@@ -4,8 +4,8 @@ Edit candidate_problems.json (add your own idea), then run:
     python labs/s1_agents/fit_rubric.py
     python labs/s1_agents/fit_rubric.py --interactive     # score a new idea by prompts
 
-The weighted score is a conversation starter, not a verdict. The red flags
-matter more than the total: one serious red flag can rule a problem out.
+Use the weighted score to start a discussion. The red flags matter more than
+the total: one serious red flag can rule a problem out.
 """
 import argparse
 import json

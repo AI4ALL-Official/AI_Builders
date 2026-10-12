@@ -10,8 +10,8 @@ python labs/s4_grounding/lab_retrieval.py --chunk 200
 ```
 Load, chunk, index (TF-IDF), and search the knowledge base in `data/kb/`.
 Notice the "2FA" question: keyword search misses documents that say
-"multi-factor" instead. That is a retrieval failure, and the model downstream
-cannot fix what it never sees.
+"multi-factor" instead. That is a retrieval failure: the model never sees the right
+document, so it cannot use it.
 
 Optional: `pip install sentence-transformers` then add `--embeddings` and compare.
 
@@ -20,7 +20,7 @@ Optional: `pip install sentence-transformers` then add `--embeddings` and compar
 python labs/s4_grounding/retrieval_eval.py
 ```
 hit@k for several chunk sizes on a small labeled question set. Add two
-questions of your own. Retrieval quality is something you measure, not something you hope for.
+questions of your own. Measure retrieval quality instead of assuming it.
 
 ### Part 3: Connect retrieval to the agent (10 min)
 ```bash

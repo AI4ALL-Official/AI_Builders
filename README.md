@@ -26,8 +26,8 @@ pytest -q                          # instructor check: everything should pass
 **No API key, or a locked-down laptop?** Every lab runs in *mock mode* with no
 key and no network. The mock (`agentkit/mock_llm.py`) is a rule-based stand-in
 that returns responses in the same shape as the real API and reproduces common
-failure modes on purpose. It is a teaching prop, not a model: use the real API
-whenever you can, and say which one you used when you report results.
+failure modes on purpose. It follows fixed rules and is meant for teaching only. Use
+the real API whenever you can, and say which one you used when you report results.
 
 ## Map of the course
 

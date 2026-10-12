@@ -13,9 +13,9 @@
 - **Secrets:** use the platform secret store. Rotate keys if one ever lands in a repo.
 - **Limits:** rate limits per user, a cap on actions per run, and a monthly spend alert.
 - **Monitoring:** review the usage report weekly. Track blocked actions, early stops, and approval rates.
-- **Failure handling:** what users see when the model API is down or slow. A clear message beats a spinner.
+- **Failure handling:** what users see when the model API is down or slow. Show a clear error message instead of an endless spinner.
 - **Ownership:** a named owner, a way to report problems, and a way to turn it off quickly.
 
 ## If your employer blocks deployment
 Deploy with fake data on a personal account, record the demo, and describe in
-your write-up what an internal deployment would need. That is a legitimate outcome.
+your write-up what an internal deployment would need. This counts as a complete capstone.

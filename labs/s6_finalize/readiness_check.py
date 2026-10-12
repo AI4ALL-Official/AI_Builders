@@ -1,7 +1,7 @@
 """Session 6: is my capstone ready to demo and submit?
 
 Automated checks on a project folder, then a short manual checklist.
-It does not judge quality; it catches the things that embarrass people on demo day.
+It does not judge quality. It catches common demo-day problems.
 
 Run:
     python labs/s6_finalize/readiness_check.py path/to/your/capstone

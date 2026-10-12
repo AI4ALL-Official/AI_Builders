@@ -9,8 +9,8 @@ streamlit run labs/s7_shipping/app.py
 ```
 Open it in two browser windows. In one, act as a user: "Close ticket T-1016,
 the monitor was delivered." In the other, tick "I am a reviewer" and approve
-the queued action. The person chatting is not the person approving; that
-separation is what changes once other people depend on the agent.
+the queued action. The person chatting and the person approving are
+different people, which is the main change once others depend on the agent.
 
 ### Look at it like an operator
 ```bash
