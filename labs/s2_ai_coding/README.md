@@ -26,8 +26,10 @@ Try:
 ### Part 3: Guided build, scaffold your capstone (25 min, see task below)
 
 ## Agentic tool task: scaffold the capstone repository
-Copy `capstone_scaffold/` to a new folder outside this repo, `git init`, then
-open it in your AI coding tool. Edit `AGENTS.md` with your project description
+Copy `capstone_scaffold/` to a new folder outside this repo and `git init`.
+Create a new **private** repository on GitHub, push to it, and add the instructor
+accounts as collaborators (see "GitHub in this course" in the top-level README).
+Then open the folder in your AI coding tool. Edit `AGENTS.md` with your project description
 first. Then give it a prompt like:
 
 > Read AGENTS.md and README.md. My capstone is: <one paragraph from your problem

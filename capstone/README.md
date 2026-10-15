@@ -21,6 +21,13 @@ across the sessions, so nothing is left to a final push.
 - A one-page write-up: problem, design decisions, risks, business value (`labs/s6_finalize/writeup_template.md`)
 - A five-minute demo (live or recorded)
 
+## How to submit
+Submit your capstone as a **private** GitHub repository with the instructors added as
+collaborators (Settings, then Collaborators), and share the link. You may make it
+public afterward, for example for a portfolio, once you have checked that the commit
+history has no keys or secrets, the repo has no real customer, patient, or employee
+data, and your employer is OK with it.
+
 ## Rubric (each dimension scored 1 to 4)
 
 | Dimension | 1 Beginning | 2 Developing | 3 Proficient | 4 Exemplary |

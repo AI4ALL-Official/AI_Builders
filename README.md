@@ -29,6 +29,30 @@ that returns responses in the same shape as the real API and reproduces common
 failure modes on purpose. It follows fixed rules and is meant for teaching only. Use
 the real API whenever you can, and say which one you used when you report results.
 
+## GitHub in this course
+
+You work in two repositories:
+
+1. **This course repo.** Clone it and run `pytest -q` to check your setup. You do
+   not push to it.
+2. **Your capstone repo.** Create it in session 2 from
+   `labs/s2_ai_coding/capstone_scaffold/`. Commit each step that works and push at
+   least weekly.
+
+**Private by default.** Create the capstone repo as private and add the
+instructor GitHub accounts as collaborators (Settings, then Collaborators). The
+usernames are shared in class. You submit by sharing the repo link.
+
+**Public is optional.** You may make your repo public, for example for a
+portfolio. Before you do, check:
+- No keys or secrets anywhere in the commit history. Making a repo public
+  exposes every past commit, so a key you deleted later is still visible.
+- No real customer, patient, or employee data.
+- Your employer is OK with it.
+
+Keys belong in `.env`, which is git-ignored. Never put them in code, a commit,
+or a chat with an AI tool.
+
 ## Map of the course
 
 | Session | Theme | In-class lab | Agentic tool task | Learner leaves with |

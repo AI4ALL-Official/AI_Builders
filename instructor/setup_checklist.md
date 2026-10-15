@@ -4,6 +4,7 @@
 - [ ] Send pre-work: setup steps from the top-level README, pandas primer, Kaggle walkthrough
 - [ ] Confirm which AI coding tools learners' employers allow; collect blockers in a sheet
 - [ ] Decide the API key plan: learner keys, a shared course key with spend limits, or mock mode
+- [ ] Share the instructor GitHub usernames; learners add them as collaborators on private capstone repos
 - [ ] Run `pytest -q` on a clean machine in mock mode and with a real key
 - [ ] Verify case study facts and links in `case_study_sources.md` are still current
 
