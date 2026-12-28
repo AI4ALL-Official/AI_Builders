@@ -3,7 +3,7 @@
 # AI4ALL Elevate: Labs and Projects
 
 Hands-on material for the seven-session AI4ALL Elevate pilot. Session slide decks
-are in `powerpoints/`; the rest of this repository holds everything learners
+are in `powerpoints/` and the rest of this repository holds everything learners
 run, build, and submit.
 
 ## The running example
