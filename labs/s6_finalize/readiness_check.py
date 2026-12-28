@@ -79,6 +79,6 @@ if __name__ == "__main__":
     for ok, msg in res:
         print(f"  [{'PASS' if ok else 'TODO'}] {msg}")
     print(f"\n{sum(ok for ok, _ in res)}/{len(res)} automated checks pass.\n")
-    print("Manual checklist (answer honestly, out loud, to a partner):")
+    print("Manual checklist (your partner reads each item; explain it or show it in your repo):")
     for item in MANUAL:
         print(f"  [ ] {item}")

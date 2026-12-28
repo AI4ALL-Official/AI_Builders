@@ -1,8 +1,8 @@
 <img src="assets/ai4all-logo.png" alt="AI4ALL logo" width="204">
 
-# AI4ALL MVP AI Builders: Labs and Projects
+# AI4ALL Elevate: Labs and Projects
 
-Hands-on material for the seven-session AI Builders pilot. Session slide decks
+Hands-on material for the seven-session AI4ALL Elevate pilot. Session slide decks
 are in `powerpoints/`; the rest of this repository holds everything learners
 run, build, and submit.
 

@@ -34,6 +34,10 @@ passages and cite the source file.
 python labs/s4_grounding/bias_probe.py
 AGENT_MOCK=1 AGENT_MOCK_BIAS=1 python labs/s4_grounding/bias_probe.py
 ```
+In Windows PowerShell, run the second command as
+`$env:AGENT_MOCK=1; $env:AGENT_MOCK_BIAS=1; python labs/s4_grounding/bias_probe.py`,
+then open a new terminal so the planted bias is off again.
+
 Counterfactual testing: same ticket, change one thing that should not matter
 (writing style, the requester's role, the requester's name), and see whether
 priority changes. The second command plants a bias in the mock so you can see
@@ -57,4 +61,4 @@ Then ask your coding tool to help you write a bias probe for your capstone:
 
 ## Between sessions (about 2 hours)
 - [ ] Ground the capstone in a relevant document set (or a public stand-in)
-- [ ] Run a short bias probe and record what surfaced in `bias_probe_log.md`
+- [ ] Run a bias probe and record what surfaced in `bias_probe_log.md`

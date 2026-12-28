@@ -1,1 +1,1 @@
-"""agentkit: the small shared library behind the AI Builders course labs."""
+"""agentkit: the small shared library behind the AI4ALL Elevate course labs."""

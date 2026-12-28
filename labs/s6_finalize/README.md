@@ -15,7 +15,8 @@ This session is open studio time. Use it to close gaps, get unstuck, and rehears
 python labs/s6_finalize/readiness_check.py path/to/your/capstone
 ```
 Automated checks (README, write-up, tests passing, no secrets, audit log,
-approval step) plus a manual checklist to answer out loud to a partner.
+approval step) plus a manual checklist. Work through it in pairs: your partner
+reads each item, and you explain it or show it in your repo.
 
 ## Agentic tool task: an outside review before demo day
 > Act as a reviewer for an internal AI agent project. Read the whole repo and
