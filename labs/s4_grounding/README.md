@@ -20,7 +20,7 @@ Optional: `pip install sentence-transformers` then add `--embeddings` and compar
 python labs/s4_grounding/retrieval_eval.py
 ```
 hit@k for several chunk sizes on a small labeled question set. Add two
-questions of your own. Measure retrieval quality instead of assuming it.
+questions of your own. Use the scores to choose a chunk size.
 
 ### Part 3: Connect retrieval to the agent (10 min)
 ```bash
@@ -61,4 +61,4 @@ Then ask your coding tool to help you write a bias probe for your capstone:
 
 ## Between sessions (about 2 hours)
 - [ ] Ground the capstone in a relevant document set (or a public stand-in)
-- [ ] Run a bias probe and record what surfaced in `bias_probe_log.md`
+- [ ] Run a bias probe and record what you found in `bias_probe_log.md`

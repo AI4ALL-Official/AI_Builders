@@ -22,7 +22,7 @@ reads each item, and you explain it or show it in your repo.
 > Act as a reviewer for an internal AI agent project. Read the whole repo and
 > score it against this rubric: <paste capstone/README.md rubric>. For each
 > dimension give a score, the evidence, and the single most valuable fix. Then
-> list anything in the repo that would embarrass me in a live demo. Do not edit files.
+> list anything in the repo that is likely to fail or look bad in a live demo. Do not edit files.
 
 Fix the highest-value items first. Then ask it for a first draft of your write-up
 from the README and code, and rewrite it in your own words, since you will present it.

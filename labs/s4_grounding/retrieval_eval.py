@@ -1,4 +1,4 @@
-"""Session 4: measure retrieval instead of eyeballing it.
+"""Session 4: measure retrieval quality.
 
 A tiny labeled test set: each question lists the document that should come
 back. We report hit@k (did the right document appear in the top k?) for
