@@ -5,7 +5,7 @@ Verify before each cohort; details and follow-up reporting change.
 ## Session 1: Agent deletes a production database (Replit and SaaStr, July 2025)
 - Fortune: https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure
 - AI Incident Database: https://incidentdatabase.ai/reports/5578/
-- Supporting example (chatbot, not agent): Moffatt v. Air Canada, 2024 BCCRT 149
+- Supporting example (a chatbot): Moffatt v. Air Canada, 2024 BCCRT 149
 
 ## Session 2: AI-assisted development, including what got worse
 - METR randomized trial with experienced open-source developers (July 2025): https://www.infoq.com/news/2025/07/ai-productivity , https://www.axios.com/2025/07/15/ai-coding-productivity-study
@@ -15,7 +15,7 @@ Verify before each cohort; details and follow-up reporting change.
 - Invariant Labs disclosure: https://invariantlabs.ai/blog/mcp-github-vulnerability
 - DevClass coverage: https://devclass.com/2025/05/27/researchers-warn-of-prompt-injection-vulnerability-in-github-mcp-with-no-obvious-fix/
 
-## Session 4: Bias that surfaced after deployment
+## Session 4: Bias found after deployment
 - Obermeyer, Powers, Vogeli, Mullainathan. "Dissecting racial bias in an algorithm used to manage the health of populations." Science 366(6464), 2019.
 
 ## Session 5: Blocking vs governing

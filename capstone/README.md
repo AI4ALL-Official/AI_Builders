@@ -1,8 +1,8 @@
 # Capstone Project
 
 Each learner builds an individual agent for a real problem from their own work,
-or a realistic stand-in from `public_scenarios.md`. It is built step by step
-across the sessions, so nothing is left to a final push.
+or a realistic stand-in from `public_scenarios.md`. You add one piece
+each session.
 
 ## Milestones
 | Session | Milestone |
@@ -39,7 +39,7 @@ data, and your employer is OK with it.
 |---|---|---|---|---|
 | **Does it work?** | Does not run end to end | Runs for the happy path only | Handles realistic requests and common errors; tests pass | Handles edge cases gracefully; stops and escalates when it should |
 | **Grounded and appropriately constrained** | Answers from the model's memory | Retrieval exists but answers do not cite it | Answers cite sources; says when it does not know; tools are scoped | Retrieval quality is measured; permissions are as narrow as they can be |
-| **Responsible AI thinking is real, not decorative** | No controls | Controls exist but are untested | Guardrails, approval step, and audit log are tested; bias probe done | Red team findings addressed; vetting memo is specific; residual risks named honestly |
+| **Responsible AI controls work and are tested** | No controls | Controls exist but are untested | Guardrails, approval step, and audit log are tested; bias probe done | Red team findings addressed; vetting memo is specific; remaining risks are listed |
 | **Can explain its value outside the team** | Describes the model, not the problem | Describes the problem but not the value | Clear problem, user, and value estimate | Value is measurable, and the ask for next steps is concrete |
 
 ## Demo day format

@@ -1,6 +1,6 @@
 # Public scenarios (if you cannot use workplace data)
 
-Each scenario comes with fake data you may use freely. Make it yours: change the
+Each scenario comes with fake data you may use freely. Change the
 company, the rules, and the tools to match a job you know.
 
 ## 1. Internal support triage

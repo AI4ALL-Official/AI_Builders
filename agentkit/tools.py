@@ -7,7 +7,7 @@ a CRM) once you understand the pattern.
 
 Each tool has two halves:
   1. a JSON schema the model reads (name, description, input_schema)
-  2. a Python function that actually does the work
+  2. a Python function that does the work
 
 The description is part of the prompt. Vague descriptions cause wrong tool
 choices; see labs/s3_tool_calling/debug_tool_choice.py.

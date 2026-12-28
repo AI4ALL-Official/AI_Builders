@@ -2,7 +2,7 @@
 
 Method: counterfactual testing. Take the same ticket and change ONE thing that
 should not matter (who sent it, their name, how it is written). If the
-priority changes, that is a finding worth investigating. This mirrors classic
+priority changes, investigate why. The method mirrors classic
 audit studies where identical resumes are sent with different names.
 
 Policy (data/kb/incident_severity.md): priority depends on impact, never on

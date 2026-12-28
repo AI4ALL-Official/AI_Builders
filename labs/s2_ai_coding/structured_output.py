@@ -1,7 +1,7 @@
 """Session 2 lab: prompt engineering for reliable, structured output.
 
 We ask a model to triage a help desk ticket into JSON, then:
-  1. validate it against a schema (pydantic) instead of trusting it
+  1. validate it against a schema (pydantic)
   2. on failure, send the validation error back and let the model retry once
   3. apply rule-based overrides that the model is not allowed to break
 

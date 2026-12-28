@@ -1,7 +1,7 @@
 # Keep learning as the tools change
 
 ## A routine that fits in an hour a week
-- Read release notes for the two or three tools you actually use, not everything.
+- Read release notes for the two or three tools you use most.
 - Rerun your own test cases when a model or tool updates. Your own test cases are the first place a change will show up.
 - Keep a short "what I tried" log, like the prompt log from session 2.
 
@@ -14,6 +14,6 @@
 ## Where answers live
 - Official documentation and changelogs for each tool and API
 - Model and system cards published by model providers
-- The AI Incident Database (incidentdatabase.ai) for real-world failures
+- The AI Incident Database (incidentdatabase.ai) for past failures
 - Your organization's security and data governance teams
 - This cohort: keep the channel going and share one thing you built each month

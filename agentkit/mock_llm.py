@@ -13,7 +13,7 @@ Why it exists
 
 How it picks a tool: it scores the overlap between the words in the request and
 the words in each tool's name and description. That is a crude model of how
-real models lean on tool descriptions, which is why description quality matters.
+real models lean on tool descriptions, so clear descriptions get better results.
 """
 from __future__ import annotations
 

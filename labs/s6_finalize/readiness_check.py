@@ -20,7 +20,7 @@ MANUAL = [
     "I can explain the problem and who has it in two sentences, without naming the model.",
     "The agent has at least two tools, and at least one of them takes a real action.",
     "Answers that use organizational knowledge come from retrieval and cite a source.",
-    "I ran a bias probe and recorded the result, even if nothing surfaced.",
+    "I ran a bias probe and recorded the result, even if I found nothing.",
     "Consequential actions pause for a human, and I can show that in the demo.",
     "Every run writes an audit log, and I can open it during Q&A.",
     "I completed the vetting memo for the model or tool I used.",
