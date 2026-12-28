@@ -3,7 +3,7 @@
 # AI4ALL MVP AI Builders: Labs and Projects
 
 Hands-on material for the seven-session AI Builders pilot. Session slide decks
-go in `powerpoints/`; the rest of this repository holds everything learners
+are in `powerpoints/`; the rest of this repository holds everything learners
 run, build, and submit.
 
 ## The running example

@@ -6,6 +6,7 @@
 - [ ] Confirm the API key plan (see below) and tell learners in session 1
 - [ ] Share the instructor GitHub usernames; learners add them as collaborators on private capstone repos
 - [ ] Run `pytest -q` on a clean machine in mock mode and with a real key
+- [ ] Send the decks with speaker notes to co-instructors and the TA privately. After editing a deck, replace the copy in `powerpoints/` with one that has no notes or comments
 - [ ] Send the code review answer key to the TA privately. It is not in this repo, because the repo is public
 - [ ] Count learners and book demo day facilitators (see below)
 - [ ] Verify case study facts and links in `case_study_sources.md` are still current
