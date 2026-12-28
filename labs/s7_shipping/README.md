@@ -30,11 +30,16 @@ their usage in your log.
 > the platform's secret store, not files. Add a usage report from the audit log.
 > List every manual step I must do in the platform's web console, in order.
 
+No API key? Deploy in mock mode: leave `AGENT_API_KEY` unset and the app runs on the
+mock model. With a key, store it as `AGENT_API_KEY` in the platform's secret store.
+
 **Acceptance checks:** a classmate can open the link and complete one request;
 no secret is in the repo; approvals and usage appear in the log.
 
-## Capstone demos (55 min)
-Five minutes each with structured peer feedback (see `capstone/README.md`).
+## Capstone demos (60 min)
+Parallel rooms of up to eight people, 7 minutes each: 5 to present, 2 for questions,
+written peer feedback, and changeover (see `capstone/README.md`). One person per room
+keeps time and calls the next presenter.
 
 ## Between sessions (after the course)
 - [ ] Submit the capstone repository, demo, and one-page write-up

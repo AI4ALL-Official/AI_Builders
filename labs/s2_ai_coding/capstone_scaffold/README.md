@@ -13,10 +13,14 @@ Who has the problem, how often it happens, and what it costs today.
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env        # add your key, or set AGENT_MOCK=1
+cp .env.example .env        # optional: add AGENT_API_KEY; blank = mock model
 python -m src.agent "your request here"
 pytest -q
 ```
+
+With no key, the agent runs on a rule-based mock model (`src/mock_llm.py`). It
+exercises your tools, loop, and controls, but it cannot judge or write. Say
+which mode you used when you report results: mock / real (delete one).
 
 ## Design decisions
 | Decision | Options considered | Why this one |

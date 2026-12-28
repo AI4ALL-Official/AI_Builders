@@ -18,16 +18,25 @@ then apply the same steps to their own capstone between sessions.
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env               # add ANTHROPIC_API_KEY, or leave it blank for mock mode
+cp .env.example .env               # optional: add AGENT_API_KEY; blank = mock mode
 python labs/s1_agents/text_vs_action.py
 pytest -q                          # instructor check: everything should pass
 ```
 
-**No API key, or a locked-down laptop?** Every lab runs in *mock mode* with no
+**No API key, or a locked-down laptop?** Every lab, and your capstone, runs in *mock mode* with no
 key and no network. The mock (`agentkit/mock_llm.py`) is a rule-based stand-in
 that returns responses in the same shape as the real API and reproduces common
 failure modes on purpose. It follows fixed rules and is meant for teaching only. Use
 the real API whenever you can, and say which one you used when you report results.
+
+**A subscription is not an API key.** Your AI coding tool signs in with its own
+account (Claude Code works with Claude Pro). An API key is separate, billed by
+use, and optional here. If you add one:
+- Put it in `.env` as `AGENT_API_KEY`. Do not `export` it or add it to your shell profile.
+- Do not call it `ANTHROPIC_API_KEY`. Claude Code picks up that name and bills the
+  key instead of using your subscription. To check for a leftover one, run
+  `echo $ANTHROPIC_API_KEY` (PowerShell: `echo $env:ANTHROPIC_API_KEY`); it should print nothing.
+- Set a low spend limit on the key before you use it.
 
 ## GitHub in this course
 
@@ -77,7 +86,7 @@ data/tickets_seed.csv seed tickets, including one with a hidden prompt injection
 labs/                one folder per session
 capstone/            requirements, rubric, public scenarios, templates
 powerpoints/         session slide decks, one per session
-instructor/          answer keys, setup checklist, facilitation notes
+instructor/          setup checklist and case study sources (answer keys are shared privately)
 tests/               smoke tests: every lab runs in mock mode
 ```
 
