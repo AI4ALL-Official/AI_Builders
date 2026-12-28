@@ -11,11 +11,13 @@ time the assistant makes the same mistake twice.
 ## Stack
 - Python 3.10+
 - Model access through `src/llm.py` only. Never call a provider SDK directly elsewhere.
+- With no key, `src/llm.py` returns the mock in `src/mock_llm.py`. Tests must run on the mock and never call a real model.
 - Tests with pytest. Run `pytest -q` before saying a change is done.
 
 ## Rules
 - Do not add new dependencies without asking first.
 - Never put API keys, tokens, or real customer data in code, tests, or fixtures. Use `.env` (it is git-ignored).
+- The model key is `AGENT_API_KEY`. Never rename it to `ANTHROPIC_API_KEY` or export a key in the shell.
 - Every tool function needs a docstring, type hints, and a test.
 - Tools that change data must be listed in `CONSEQUENTIAL_TOOLS` in `src/tools.py`.
 - Keep functions under about 40 lines. Prefer simple, readable code.

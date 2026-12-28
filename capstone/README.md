@@ -21,6 +21,11 @@ across the sessions, so nothing is left to a final push.
 - A one-page write-up: problem, design decisions, risks, business value (`labs/s6_finalize/writeup_template.md`)
 - A five-minute demo (live or recorded)
 
+**No API key needed.** The scaffold includes a mock model, and a capstone that runs
+on it is a complete submission. Say in the write-up which one you used. The mock
+follows rules, so a bias probe run on it tests your own code, not a real model's
+judgment. Note that limit in your bias probe log.
+
 ## How to submit
 Submit your capstone as a **private** GitHub repository with the instructors added as
 collaborators (Settings, then Collaborators), and share the link. You may make it
@@ -36,6 +41,11 @@ data, and your employer is OK with it.
 | **Grounded and appropriately constrained** | Answers from the model's memory | Retrieval exists but answers do not cite it | Answers cite sources; says when it does not know; tools are scoped | Retrieval quality is measured; permissions are as narrow as they can be |
 | **Responsible AI thinking is real, not decorative** | No controls | Controls exist but are untested | Guardrails, approval step, and audit log are tested; bias probe done | Red team findings addressed; vetting memo is specific; residual risks named honestly |
 | **Can explain its value outside the team** | Describes the model, not the problem | Describes the problem but not the value | Clear problem, user, and value estimate | Value is measurable, and the ask for next steps is concrete |
+
+## Demo day format
+Demos run in parallel rooms of up to eight people. Each person gets 7 minutes: 5 to
+present, 2 for questions, feedback, and changeover. Have your backup recording open
+before your turn.
 
 ## Peer feedback form (demo day)
 For each demo, write one line for each:

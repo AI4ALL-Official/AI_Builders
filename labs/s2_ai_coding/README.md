@@ -38,6 +38,9 @@ first. Then give it a prompt like:
 > one read-only tool for my problem, using fake data in a JSON file under data/.
 > Add a test for it. Run pytest and show me the result.
 
+The scaffold runs with no API key: `python -m src.agent "hello"` uses the mock model
+in `src/mock_llm.py`.
+
 Prompting techniques to practice (from the session):
 - Give context (the rules file), be specific about inputs and outputs, include an example.
 - Ask for a plan before code on anything bigger than one function.

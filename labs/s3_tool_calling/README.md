@@ -43,6 +43,10 @@ In your capstone repo, prompt your AI coding tool:
 - A test proves the action tool really changes the data
 - The loop cannot run forever
 
+**Running on the mock model?** It picks tools by matching words in your request to
+tool names and descriptions, so use words that appear in them. For exact tests, script
+it: see the top of `src/mock_llm.py`.
+
 **Constraints discussion:** if your laptop blocks installs or your company
 blocks the API, run in mock mode, use a personal machine with fake data, or
 pair with someone who has access. Write down the constraint and include it in your
