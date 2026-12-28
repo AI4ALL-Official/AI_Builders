@@ -1,3 +1,5 @@
+<img src="assets/ai4all-logo.png" alt="AI4ALL logo" width="204">
+
 # AI4ALL MVP AI Builders: Labs and Projects
 
 Hands-on material for the seven-session AI Builders pilot. Session slide decks
@@ -84,6 +86,7 @@ agentkit/            shared library: model client, mock model, tools, retrieval,
 data/kb/             knowledge base documents (fictional IT policies)
 data/tickets_seed.csv seed tickets, including one with a hidden prompt injection (T-1018)
 labs/                one folder per session
+assets/              AI4ALL logo
 capstone/            requirements, rubric, public scenarios, templates
 powerpoints/         session slide decks, one per session
 instructor/          setup checklist and case study sources (answer keys are shared privately)
