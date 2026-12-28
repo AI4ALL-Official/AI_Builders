@@ -25,7 +25,7 @@ python labs/s1_agents/text_vs_action.py
 pytest -q                          # instructor check: everything should pass
 ```
 
-**No API key, or a locked-down laptop?** Every lab, and your capstone, runs in *mock mode* with no
+**No API key, or a locked-down laptop?** Every lab, and your capstone (if desired), runs in *mock mode* with no
 key and no network. The mock (`agentkit/mock_llm.py`) is a rule-based stand-in
 that returns responses in the same shape as the real API and reproduces common
 failure modes on purpose. It follows fixed rules and is meant for teaching only. Use
